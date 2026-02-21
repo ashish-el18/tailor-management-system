@@ -1,0 +1,7 @@
+{
+  "name": "NICE TAILOR Management System",
+  "description": "A comprehensive shop management system for tailors to manage customers, take precise measurements for Gents and Ladies, track order status, and generate bills.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
